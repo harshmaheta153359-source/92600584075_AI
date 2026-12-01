@@ -1,6 +1,3 @@
-#NAME : Harsh Maheta
-#ENO: 92600584075
-
 print("===== Expert System =====")
 print("Answer the following questions with yes or no.")
 
